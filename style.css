@@ -1,0 +1,7 @@
+@font-face{font-family:Lilita;src:url(LilitaOne.ttf)}@font-face{font-family:Nunito;src:url(Nunito.ttf);font-weight:200 1000}
+*{box-sizing:border-box}body{margin:0;font:600 17px/1.6 Nunito,Arial,sans-serif;color:#17324a;background:#fff}
+h1,h2{font-family:Lilita,sans-serif;font-weight:400;line-height:1.15}a{color:#0b5f8f}
+header{background:#0f9fd6;color:#fff;text-align:center;padding:44px 20px 0;overflow:hidden}header h1{font-size:clamp(40px,11vw,76px);margin:12px 0 6px}header img.i{width:112px;border-radius:26px}
+.s{display:flex;gap:18px;justify-content:center;margin-top:30px}.s img{width:min(30%,240px);border-radius:22px 22px 0 0;border:6px solid #17324a;border-bottom:0;display:block}
+main{max-width:760px;margin:0 auto;padding:34px 20px 50px}main h1{font-size:40px;margin:0 0 4px}main h2{font-size:25px;margin:32px 0 6px}
+footer{background:#17324a;color:#fff;padding:24px 20px;text-align:center}footer a{color:#ffd75e}
